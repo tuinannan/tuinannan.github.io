@@ -3,13 +3,13 @@
     *33rd IEEE International Symposium on High-Performance Computer Architecture.*    
     **<span style="color:#cc0000">(HPCA'27)</span>**
 
-1. **<a href="/files/ccs26.pdf" style= "color: #464646"> <u>Trapped Handler: A Practical Performance Degradation Attack on
+1. **<a href="/files/ccs26_1.pdf" style= "color: #464646"> <u>Trapped Handler: A Practical Performance Degradation Attack on
 NVIDIA vGPU via Preemption Manipulation</u>**</a>   
     Cheng Gu, Fatemeh Moradihaghighi, Daniel Genkin, Zhuo Li, Mengyuan Li, Zhenkai Zhang, **Yanan Guo**  
     *33rd ACM Conference on Computer and Communications Security*.  
     **<span style="color:#cc0000">(CCS'26)</span>**
    
-1. **<a href="/files/ccs26.pdf" style= "color: #464646"> <u>From Fault to Oracle: Breaking Google Pixel TPU Hardware Memory Isolation via Trusted Deserialization Faults</u>**</a>   
+1. **<a href="/files/ccs26_2.pdf" style= "color: #464646"> <u>From Fault to Oracle: Breaking Google Pixel TPU Hardware Memory Isolation via Trusted Deserialization Faults</u>**</a>   
     Minghao Lin, Guanxing Wen, Haoxuan Xu, Yuzhou Fang, Nanzi Yang, Xiaokuan Zhang, **Yanan Guo**, Zhuo Zhang, Mengyuan Li  
     *33rd ACM Conference on Computer and Communications Security*.  
     **<span style="color:#cc0000">(CCS'26)</span>**
@@ -24,13 +24,13 @@ NVIDIA vGPU via Preemption Manipulation</u>**</a>
     *35th USENIX Security Symposium*.  
     **<span style="color:#cc0000">(USENIX Security'26)</span>**
 
-1. **<a href="/files/oakland26_1.pdf" style= "color: #464646"> <u>Demystifying and Exploiting ASLR on NVIDIA GPUs</u>**</a>   
+1. **<a href="/files/sp26_1.pdf" style= "color: #464646"> <u>Demystifying and Exploiting ASLR on NVIDIA GPUs</u>**</a>   
    Ruofan Zhu, Ganhao Chen, Wenbo Shen, Lyuye Zhang, Dakun Shen, Rui Chang, and **Yanan Guo**  
    *47th IEEE Symposium on Security and Privacy.*  
    **<span style="color:#cc0000">(S&P'26)</span>**  
    **<span style="color:#cc0000">Distinguished Paper Award</span>**  
 
-1. **<a href="/files/oakland26_2.pdf" style= "color: #464646"> <u>GeForge: Hammering GDDR Memory to Forge GPU Page Tables for Fun and Profit</u>**</a>  
+1. **<a href="/files/sp26_2.pdf" style= "color: #464646"> <u>GeForge: Hammering GDDR Memory to Forge GPU Page Tables for Fun and Profit</u>**</a>  
     Junpeng Wan, **Yanan Guo**, Zhi Zhang, Dave (Jing) Tian, Zhenkai Zhang   
     *47th IEEE Symposium on Security and Privacy.*   
     **<span style="color:#cc0000">(S&P'26)</span>**
