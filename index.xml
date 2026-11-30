@@ -65,14 +65,14 @@ Cheng Gu, Zhenkai Zhang, Xin Xin, Daniel Genkin, &lt;strong&gt;Yanan Guo&lt;/str
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;(HPCA&#39;27)&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/ccs26.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;Trapped Handler: A Practical Performance Degradation Attack on
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/ccs26_1.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;Trapped Handler: A Practical Performance Degradation Attack on
 NVIDIA vGPU via Preemption Manipulation&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
 Cheng Gu, Fatemeh Moradihaghighi, Daniel Genkin, Zhuo Li, Mengyuan Li, Zhenkai Zhang, &lt;strong&gt;Yanan Guo&lt;/strong&gt;&lt;br&gt;
 &lt;em&gt;33rd ACM Conference on Computer and Communications Security&lt;/em&gt;.&lt;br&gt;
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;(CCS&#39;26)&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/ccs26.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;From Fault to Oracle: Breaking Google Pixel TPU Hardware Memory Isolation via Trusted Deserialization Faults&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/ccs26_2.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;From Fault to Oracle: Breaking Google Pixel TPU Hardware Memory Isolation via Trusted Deserialization Faults&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
 Minghao Lin, Guanxing Wen, Haoxuan Xu, Yuzhou Fang, Nanzi Yang, Xiaokuan Zhang, &lt;strong&gt;Yanan Guo&lt;/strong&gt;, Zhuo Zhang, Mengyuan Li&lt;br&gt;
 &lt;em&gt;33rd ACM Conference on Computer and Communications Security&lt;/em&gt;.&lt;br&gt;
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;(CCS&#39;26)&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -90,14 +90,14 @@ Cheng Gu, Reese Levine, Zhenkai Zhang, Tyler Sorensen, &lt;strong&gt;Yanan Guo&l
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;(USENIX Security&#39;26)&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/oakland26_1.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;Demystifying and Exploiting ASLR on NVIDIA GPUs&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/sp26_1.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;Demystifying and Exploiting ASLR on NVIDIA GPUs&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
 Ruofan Zhu, Ganhao Chen, Wenbo Shen, Lyuye Zhang, Dakun Shen, Rui Chang, and &lt;strong&gt;Yanan Guo&lt;/strong&gt;&lt;br&gt;
 &lt;em&gt;47th IEEE Symposium on Security and Privacy.&lt;/em&gt;&lt;br&gt;
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;(S&amp;amp;P&#39;26)&lt;/span&gt;&lt;/strong&gt;&lt;br&gt;
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;Distinguished Paper Award&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
-&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/oakland26_2.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;GeForge: Hammering GDDR Memory to Forge GPU Page Tables for Fun and Profit&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;http://yananguo.com/files/sp26_2.pdf&#34; style= &#34;color: #464646&#34;&gt; &lt;u&gt;GeForge: Hammering GDDR Memory to Forge GPU Page Tables for Fun and Profit&lt;/u&gt;&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;
 Junpeng Wan, &lt;strong&gt;Yanan Guo&lt;/strong&gt;, Zhi Zhang, Dave (Jing) Tian, Zhenkai Zhang&lt;br&gt;
 &lt;em&gt;47th IEEE Symposium on Security and Privacy.&lt;/em&gt;&lt;br&gt;
 &lt;strong&gt;&lt;span style=&#34;color:#cc0000&#34;&gt;(S&amp;amp;P&#39;26)&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
